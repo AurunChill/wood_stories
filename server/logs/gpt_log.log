@@ -1,0 +1,53 @@
+2024-06-04:09:27:10,607 INFO     [logger.py:53] Requesting response from gpt-3.5-turbo-0125 with prompt: Imagine that you are script maker
+
+Script theme: Main asks wizard about necormancer
+
+Available characters:
+Roles: MAIN, WIZARD, NECROMANCER, KNIGHT
+
+Available actions:
+begin_dialogue_to(role: Roles) // Main begins to speak with <role>
+come_to(role: Roles) // Main goes to <role>
+
+You must send me json data of script. Example of data (!your response strictly follow the pattern!) 
+NEVER USE MAIN IN ACTIONS. THERE ONLY TWO ROLES IN "dialogue". THERE ALWAYS COME_TO BEFORE BEGIN_DIALOGUE_TO!
+
+{ 
+  "script":[
+    {
+      "actions": [
+        "come_to(WIZARD)",
+        "begin_dialogue_to(WIZARD)"
+      ],
+      "dialogue":[
+        {
+          "speaker": "MAIN",
+          "text": "Hi, Wizard!"
+        },
+        {
+          "speaker": "WIZARD",
+          "text": "Hi, Main!"
+        }
+      ]
+    },
+    {
+      "actions": [
+        "come_to(NECROMANCER)",
+        "begin_dialogue_to(NECROMANCER)"
+      ],
+      "dialogue":[
+        {
+          "speaker": "MAIN",
+          "text": "Hi, Necromancer!"
+        },
+        {
+          "speaker": "NECROMANCER",
+          "text": "Hi"
+        }
+      ]
+    }
+  ]
+}
+
+Give me very very long response json!!! Story must be logical and finished!!!
+2024-06-04:09:27:23,465 INFO     [logger.py:53] Response received: {'transaction_time': '2024-06-04 12:27:23.465249+03:00', 'user_role': 'user', 'model': 'gpt-3.5-turbo-0125', 'prompt_tokens': 317, 'completion_tokens': 725, 'total_tokens': 1042, 'prompt_price': 0.04565, 'completion_price': 0.3132, 'total_price': 0.35885, 'prompt': 'Imagine that you are script maker\n\nScript theme: Main asks wizard about necormancer\n\nAvailable characters:\nRoles: MAIN, WIZARD, NECROMANCER, KNIGHT\n\nAvailable actions:\nbegin_dialogue_to(role: Roles) // Main begins to speak with <role>\ncome_to(role: Roles) // Main goes to <role>\n\nYou must send me json data of script. Example of data (!your response strictly follow the pattern!) \nNEVER USE MAIN IN ACTIONS. THERE ONLY TWO ROLES IN "dialogue". THERE ALWAYS COME_TO BEFORE BEGIN_DIALOGUE_TO!\n\n{ \n  "script":[\n    {\n      "actions": [\n        "come_to(WIZARD)",\n        "begin_dialogue_to(WIZARD)"\n      ],\n      "dialogue":[\n        {\n          "speaker": "MAIN",\n          "text": "Hi, Wizard!"\n        },\n        {\n          "speaker": "WIZARD",\n          "text": "Hi, Main!"\n        }\n      ]\n    },\n    {\n      "actions": [\n        "come_to(NECROMANCER)",\n        "begin_dialogue_to(NECROMANCER)"\n      ],\n      "dialogue":[\n        {\n          "speaker": "MAIN",\n          "text": "Hi, Necromancer!"\n        },\n        {\n          "speaker": "NECROMANCER",\n          "text": "Hi"\n        }\n      ]\n    }\n  ]\n}\n\nGive me very very long response json!!! Story must be logical and finished!!!', 'response': '{\n  "script": [\n    {\n      "actions": [\n        "come_to(WIZARD)",\n        "begin_dialogue_to(WIZARD)"\n      ],\n      "dialogue": [\n        {\n          "speaker": "MAIN",\n          "text": "Hi, Wizard!"\n        },\n        {\n          "speaker": "WIZARD",\n          "text": "Hi, Main! What brings you to my humble abode?"\n        },\n        {\n          "speaker": "MAIN",\n          "text": "I seek your wisdom, oh great Wizard. I have heard rumors of a powerful necromancer roaming the lands, causing havoc and spreading darkness. Can you help me track down this evil being?"\n        },\n        {\n          "speaker": "WIZARD",\n          "text": "Ah, yes. I have heard of this necromancer as well. His dark powers are indeed a threat to the realm. Fear not, Main. I will aid you in your quest to find and defeat this necromancer."\n        }\n      ]\n    },\n    {\n      "actions": [\n        "come_to(NECROMANCER)",\n        "begin_dialogue_to(NECROMANCER)"\n      ],\n      "dialogue": [\n        {\n          "speaker": "MAIN",\n          "text": "Hello, Necromancer."\n        },\n        {\n          "speaker": "NECROMANCER",\n          "text": "Greetings, Main. What brings you to my domain?"\n        },\n        {\n          "speaker": "MAIN",\n          "text": "I have come to put an end to your dark deeds, necromancer. Your twisted magic has caused suffering and despair. It is time to face justice."\n        },\n        {\n          "speaker": "NECROMANCER",\n          "text": "Ha! You dare challenge me, mortal? You are nothing compared to the power of necromancy. Prepare to meet your doom!"\n        },\n        {\n          "speaker": "MAIN",\n          "text": "I may be just a mere mortal, but I fight for what is right. With the help of the Wizard, I will defeat you and rid the land of your evil presence once and for all."\n        }\n      ]\n    },\n    {\n      "actions": [\n        "come_to(KNIGHT)",\n        "begin_dialogue_to(KNIGHT)"\n      ],\n      "dialogue": [\n        {\n          "speaker": "MAIN",\n          "text": "Hello, Knight."\n        },\n        {\n          "speaker": "KNIGHT",\n          "text": "Greetings, Main. What task do you require of me?"\n        },\n        {\n          "speaker": "MAIN",\n          "text": "I seek your aid, noble Knight. Together with the Wizard and the power of righteousness on our side, we must face the necromancer and put an end to his dark reign of terror."\n        },\n        {\n          "speaker": "KNIGHT",\n          "text": "I pledge my sword and my loyalty to this cause, Main. The necromancer\'s evil must be vanquished, and I will fight alongside you to ensure that justice prevails."\n        },\n        {\n          "speaker": "MAIN",\n          "text": "With the Wizard\'s knowledge, the necromancer\'s dark magic shall be dispelled. With the Knight\'s valor, we shall bring an end to his tyranny. Let us march forth and rid the world of this evil once and for all!"\n        }\n      ]\n    }\n  ]\n}'}
